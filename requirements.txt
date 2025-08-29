@@ -1,0 +1,6 @@
+ipykernel
+numpy
+pandas 
+sklearn
+nltk
+nltk punkt

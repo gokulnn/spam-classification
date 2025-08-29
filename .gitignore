@@ -1,0 +1,10 @@
+# Ignore Python virtual environment
+venv/
+.env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# Windows system files
+Thumbs.db
